@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HoloPhaze — Pilot a drone through the data stream</title>
+<meta name="description" content="HoloPhaze is a fast endless runner from HarbCore Studios. Pilot a drone through the data stream, dodge the obstacles, collect data and unlock new drones. Coming soon to Google Play.">
+<style>
+  :root { --cyan:#00e5ff; --pink:#ff2d95; --bg:#05070f; --panel:#0b1226; --text:#e8f6ff; --muted:#8fa8c8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif; line-height:1.6; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header { text-align:center; padding:72px 20px 40px; background:linear-gradient(rgba(5,7,15,.55), rgba(5,7,15,.82)), url('hero.jpg') center/cover no-repeat, radial-gradient(ellipse at 50% 0%, rgba(0,229,255,.18), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(255,45,149,.12), transparent 55%); }
+  h1 { font-size:clamp(44px, 10vw, 84px); letter-spacing:.12em; font-weight:800; line-height:1; background:linear-gradient(90deg, var(--cyan), #7dd3fc 45%, var(--pink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .tag { margin-top:14px; font-size:clamp(17px, 3vw, 22px); color:var(--muted); }
+  .tag b { color:var(--cyan); font-weight:600; }
+  .cta { display:inline-block; margin-top:28px; padding:13px 30px; border:2px solid var(--cyan); border-radius:8px; color:var(--cyan); text-decoration:none; font-weight:700; letter-spacing:.08em; }
+  .cta:hover { background:rgba(0,229,255,.12); }
+  section { padding:36px 0; }
+  h2 { color:var(--cyan); letter-spacing:.1em; font-size:20px; margin-bottom:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid rgba(0,229,255,.25); border-radius:10px; padding:18px; }
+  .card h3 { color:#fff; font-size:16px; margin-bottom:6px; }
+  .card p { color:var(--muted); font-size:15px; }
+  .sectors { display:flex; flex-wrap:wrap; gap:8px; }
+  .sectors span { border:1px solid rgba(0,229,255,.4); color:var(--cyan); border-radius:20px; padding:5px 14px; font-size:14px; letter-spacing:.06em; }
+  footer { border-top:1px solid rgba(143,168,200,.25); padding:28px 20px 40px; text-align:center; color:var(--muted); font-size:14px; }
+  footer a { color:var(--cyan); text-decoration:none; margin:0 10px; }
+  footer a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>HOLOPHAZE</h1>
+    <p class="tag">Pilot a drone through the <b>data stream</b>. Dodge the obstacles. Collect the data. Go further.</p>
+    <a class="cta" href="#play">COMING SOON TO GOOGLE PLAY</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>THE GAME</h2>
+    <p>HoloPhaze is a fast endless runner set inside a living data stream. You fly a drone down the tunnel as the stream throws obstacles at you — the further you go, the faster and denser it gets. Data you collect buys new drones, power cores, thrusters and skins, and milestones reward you for every run.</p>
+  </section>
+
+  <section>
+    <h2>WHAT'S INSIDE</h2>
+    <div class="grid">
+      <div class="card"><h3>8 Drones</h3><p>From the Pioneer to the Abyss, each with its own ability — EMP, Void Phase, Time Rift and more.</p></div>
+      <div class="card"><h3>5 Sectors</h3><p>Entry, Adaptive, Darknet, Lockdown and Deep Stream. Each one changes the tunnel around you.</p></div>
+      <div class="card"><h3>Build Your Drone</h3><p>Power cores, thrusters and skins — mix and match to fly the way you want.</p></div>
+      <div class="card"><h3>Rewards</h3><p>Daily streaks and legacy milestones pay out data for distance, sectors reached and runs flown.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>SECTORS</h2>
+    <div class="sectors">
+      <span>ENTRY STREAM</span><span>ADAPTIVE STREAM</span><span>DARKNET STREAM</span><span>LOCKDOWN STREAM</span><span>DEEP STREAM</span>
+    </div>
+  </section>
+
+  <section id="play">
+    <h2>PLAY</h2>
+    <p>HoloPhaze is coming soon to Google Play, with the App Store to follow. Check back here for the launch date.</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 HarbCore Studios</p>
+  <p><a href="privacy.html">Privacy Policy</a> <a href="mailto:harbin.gamedev@gmail.com">Contact</a></p>
+</footer>
+</body>
+</html>
